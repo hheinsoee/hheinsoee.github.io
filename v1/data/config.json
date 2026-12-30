@@ -1,0 +1,206 @@
+{
+ "name": "Hein Soe",
+ "title": "web developer",
+ "description": "frontend backend developer",
+ "contact": {
+  "email": "hi@heinsoe.com",
+  "phone": ""
+ },
+ "links": {
+  "gitbub": "https://github.com/hheinsoee",
+  "website": "www.heinsoe.com"
+ },
+ "materialTheme": {
+  "palette": {
+   "mode": "dark",
+   "primary": {
+    "main": "#dedede"
+   },
+   "secondary": {
+    "main": "#56646F"
+   },
+   "background": {
+    "default": "#394249",
+    "paper": "#394259"
+   },
+   "text": {
+    "primary": "#eeeeee"
+   }
+  }
+ },
+ "skills": [
+  {
+   "label": "Web Development",
+   "data": [
+    {
+     "label": "php",
+     "key": "php",
+     "percent": 70,
+     "color": "#848DB8"
+    },
+    {
+     "label": "mysql",
+     "key": "mysql",
+     "percent": 87,
+     "color": "#E56C01"
+    },
+    {
+     "label": "sass",
+     "key": "sass",
+     "percent": 45,
+     "color": "#F75C9B"
+    },
+    {
+     "label": "js",
+     "key": "js",
+     "percent": 80,
+     "color": "#E4D00F"
+    },
+    {
+     "label": "jsx",
+     "key": "jsx",
+     "percent": 75,
+     "color": "#61DBFB"
+    },
+    {
+     "label": "css",
+     "key": "css",
+     "percent": 95,
+     "color": "#2EA7D9"
+    },
+    {
+     "label": "html",
+     "key": "html",
+     "percent": 99,
+     "color": "#EF4211"
+    },
+    {
+     "label": "nodeJs",
+     "key": "nodeJs",
+     "percent": 10,
+     "color": "#41C42C"
+    }
+   ]
+  },
+  {
+   "label": "Framework",
+   "data": [
+    {
+     "label": "Laravel",
+     "key": "laravel",
+     "percent": 50,
+     "color": "#ED4F45"
+    },
+    {
+     "label": "ReactJs",
+     "key": "react",
+     "percent": 75,
+     "color": "#10C8ED"
+    }
+   ]
+  },
+  {
+   "label": "Graphic Design Tools",
+   "data": [
+    {
+     "label": "Adobe Photoshop",
+     "key": "photoshop",
+     "percent": 90,
+     "color": "#0F75F4"
+    },
+    {
+     "label": "Adobe Illustrator",
+     "key": "illustrator",
+     "percent": 60,
+     "color": "#F78F00"
+    },
+    {
+     "label": "Adobe Premiere",
+     "key": "premiere",
+     "percent": 80,
+     "color": "#9494F7"
+    },
+    {
+     "label": "Adobe After Effects",
+     "key": "after_effects",
+     "percent": 20,
+     "color": "#E286F7"
+    }
+   ]
+  }
+ ],
+ "recent_works": [
+  {
+   "slug": "fornet",
+   "title": "FORNET",
+   "time": "2022-02-22",
+   "languages": [
+    {
+     "name": "php"
+    },
+    {
+     "name": "mySQL"
+    },
+    {
+     "name": "html"
+    },
+    {
+     "name": "css"
+    },
+    {
+     "name": "js"
+    }
+   ]
+  },
+  {
+   "slug": "service-web",
+   "title": "Service Web",
+   "time": "2021-07-07",
+   "languages": [
+    {
+     "name": "php"
+    },
+    {
+     "name": "mySQL"
+    },
+    {
+     "name": "html"
+    },
+    {
+     "name": "css"
+    },
+    {
+     "name": "js"
+    }
+   ]
+  },
+  {
+   "slug": "my-portfolio-v-2",
+   "title": "My Portfolio V-2",
+   "time": "2019-06-06",
+   "languages": [
+    {
+     "name": "php"
+    },
+    {
+     "name": "mySQL"
+    },
+    {
+     "name": "jsx"
+    },
+    {
+     "name": "html"
+    },
+    {
+     "name": "css"
+    },
+    {
+     "name": "js"
+    },
+    {
+     "name": "ReactJs"
+    }
+   ]
+  }
+ ]
+}

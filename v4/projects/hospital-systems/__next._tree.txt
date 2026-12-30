@@ -1,0 +1,10 @@
+:HL["/v4/_next/static/media/13971731025ec697-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/v4/_next/static/media/bb3ef058b751a6ad-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/v4/_next/static/css/da0cd77eace39cac.css","style"]
+:HL["/v4/_next/static/css/23788f057f8c7a16.css","style"]
+5:[["children",{"s":"__PAGE__","h":160}]]
+4:[["children",{"s":{"n":"slug","t":"d","k":"hospital-systems","s":[]},"h":96,"c":"$Q5"}]]
+3:[["children",{"s":"projects","h":96,"c":"$Q4"}]]
+2:[["children",{"s":"(public)","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"(frontend)","h":96,"c":"$Q2"}]]
+0:{"b":"dkLtMcinf6DGJ2yFdOeA1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

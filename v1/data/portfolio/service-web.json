@@ -1,0 +1,34 @@
+{
+ "id": "20210707",
+ "slug": "service-web",
+ "title": "Service Web",
+ "excerpt": "FORNET ၏ ဝန်ဆောင်မှုများကို အချိန်နှင့်တစ်ပြေးညီ ဖေါ်ပြနိုင်သော ဝဘ်ဆိုက် စာမျက်နာ",
+ "description": "FORNET ၏ ဝန်ဆောင်မှုများကို အချိန်နှင့်တစ်ပြေးညီ ဖေါ်ပြနိုင်သော ဝဘ်ဆိုက် စာမျက်နာ",
+ "time": "2021-07-07",
+ "images": {
+  "xs": "/v1/data/img/service-web.jpg",
+  "s": "/v1/data/img/service-web.jpg",
+  "m": "/v1/data/img/service-web.jpg",
+  "l": "/v1/data/img/service-web.jpg"
+ },
+ "languages": [
+  {
+   "name": "php"
+  },
+  {
+   "name": "mySQL"
+  },
+  {
+   "name": "html"
+  },
+  {
+   "name": "css"
+  },
+  {
+   "name": "js"
+  }
+ ],
+ "github_link": "",
+ "demo_link": "",
+ "content": "<p>FORNET ၏ ဝန်ဆောင်မှုများကို အချိန်နှင့်တစ်ပြေးညီ ဖေါ်ပြနိုင်သော ဝဘ်ဆိုက် စာမျက်နာ</p><p><img src=\"/v1/data/img/service-web.jpg\" alt=\"\" style=\"max-width:100%\"/></p>"
+}
