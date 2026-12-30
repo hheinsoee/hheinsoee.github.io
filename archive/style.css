@@ -17,5 +17,3 @@ h2 { font-size: clamp(28px, 3.4vw, 40px); font-weight: 700; line-height: 1.15; l
 .stack { margin-top: 6px; font-weight: 600; }
 .about { margin-top: 12px; color: var(--soft); max-width: 44ch; }
 .open { display: inline-block; margin-top: 18px; font-weight: 600; color: var(--mark); }
-.lost { border-block: 1px solid var(--line); padding: 32px 0; }
-.lost .about { max-width: 64ch; }

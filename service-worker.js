@@ -1,4 +1,4 @@
-// The 2022 site could leave a cached copy of itself behind. This removes it.
+// The first site could leave a cached copy of itself behind. This removes it.
 self.addEventListener('install', () => self.skipWaiting())
 self.addEventListener('activate', (event) => {
   event.waitUntil(
